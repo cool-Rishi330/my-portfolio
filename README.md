@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rishi — Personal Portfolio
 
 A clean, responsive personal portfolio for Manirishi (Rishi), a B.Tech Information Technology student at MGIT, Hyderabad. The site presents his education, programming background, interest in networking and cloud computing, current AWS learning journey, and goal of becoming a Cloud Engineer.
@@ -102,3 +103,8 @@ The project is a static site and can be deployed directly; it does not need a ba
 
 - The site uses browser local storage only to remember the selected theme. If local storage is unavailable, the theme toggle still works for the current page session.
 - The portfolio content is based on the information provided. It does not claim internships, certifications, awards, grades, professional experience or completed AWS projects.
+=======
+# my-portfolio
+Hey everyone this is my first portfolio in my github repository
+and i am looking for new new projcts to solve
+>>>>>>> b01a2089b8664fc814435d4423f93f7496ab3876
